@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.env
+*.pyc
+output_reports/
+processed_cheques/
+archived_originals/
